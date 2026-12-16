@@ -6,7 +6,7 @@ Linux, Windows or a Pterodactyl panel. Developers write the game rules as server
 Lua 5.4, much like FiveM resources, and build menus and HUDs in HTML. **SixM Online** is SixM's own
 freeroam server.
 
-Website: **[sixm.win](https://sixm.win)** · Discord: [discord.gg/SJ6qagzNJ2](https://discord.gg/SJ6qagzNJ2) ·
+Website: **[sixm.win](https://sixm.win)** · Discord: [discord.gg/playsixm](https://discord.gg/playsixm) ·
 Fluxer: [fluxer.gg/cNnlkKYl](https://fluxer.gg/cNnlkKYl) · X: [@PlaySixM](https://x.com/PlaySixM)
 
 ## Start here
